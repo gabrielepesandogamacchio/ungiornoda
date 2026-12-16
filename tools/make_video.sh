@@ -1,5 +1,5 @@
 #!/bin/bash
-# Video di sfondo dell'apertura (PROVVISORIO: spezzoni della sigla, https://youtu.be/MVeWe8grijE).
+# Video di sfondo dell'apertura (PROVVISORIO: spezzoni della sigla, https://youtu.be/f0xcsGRWuoI).
 # Uso: tools/make_video.sh <video sorgente> ["inizio:fine inizio:fine ..."]
 # Esempio con una clip nuova di Riccardo:  tools/make_video.sh clip.mov "0:12"
 # La sigla ha i sottotitoli impressi in basso: si taglia il 14% inferiore del fotogramma (CROP_H).
